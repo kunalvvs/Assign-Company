@@ -1,0 +1,154 @@
+{
+  "companies": [
+    {
+      "id": 1,
+      "name": "TechCorp Solutions",
+      "location": "San Francisco, CA",
+      "industry": "Software Development",
+      "employees": 250,
+      "description": "Leading provider of cloud-based software solutions",
+      "founded": 2010,
+      "website": "https://techcorp.com"
+    },
+    {
+      "id": 2,
+      "name": "Global Finance Inc",
+      "location": "New York, NY",
+      "industry": "Finance",
+      "employees": 1200,
+      "description": "International investment and banking services",
+      "founded": 1995,
+      "website": "https://globalfinance.com"
+    },
+    {
+      "id": 3,
+      "name": "GreenEnergy Corp",
+      "location": "Austin, TX",
+      "industry": "Renewable Energy",
+      "employees": 450,
+      "description": "Solar and wind energy solutions provider",
+      "founded": 2008,
+      "website": "https://greenenergy.com"
+    },
+    {
+      "id": 4,
+      "name": "HealthPlus Medical",
+      "location": "Boston, MA",
+      "industry": "Healthcare",
+      "employees": 800,
+      "description": "Advanced medical devices and healthcare technology",
+      "founded": 2000,
+      "website": "https://healthplus.com"
+    },
+    {
+      "id": 5,
+      "name": "RetailMax",
+      "location": "Chicago, IL",
+      "industry": "Retail",
+      "employees": 5000,
+      "description": "Multi-channel retail and e-commerce platform",
+      "founded": 1985,
+      "website": "https://retailmax.com"
+    },
+    {
+      "id": 6,
+      "name": "CloudBase Systems",
+      "location": "Seattle, WA",
+      "industry": "Software Development",
+      "employees": 300,
+      "description": "Infrastructure and cloud management services",
+      "founded": 2012,
+      "website": "https://cloudbsystems.com"
+    },
+    {
+      "id": 7,
+      "name": "EduTech Innovations",
+      "location": "Denver, CO",
+      "industry": "Education",
+      "employees": 150,
+      "description": "E-learning platform for professional development",
+      "founded": 2015,
+      "website": "https://edutech.com"
+    },
+    {
+      "id": 8,
+      "name": "TransportPlus Logistics",
+      "location": "Atlanta, GA",
+      "industry": "Logistics",
+      "employees": 2000,
+      "description": "Global supply chain and logistics solutions",
+      "founded": 1990,
+      "website": "https://transportplus.com"
+    },
+    {
+      "id": 9,
+      "name": "FoodDelight Industries",
+      "location": "Los Angeles, CA",
+      "industry": "Food & Beverage",
+      "employees": 600,
+      "description": "Premium food manufacturing and distribution",
+      "founded": 1975,
+      "website": "https://fooddelight.com"
+    },
+    {
+      "id": 10,
+      "name": "TravelWorld Agency",
+      "location": "Miami, FL",
+      "industry": "Travel & Tourism",
+      "employees": 400,
+      "description": "Full-service travel planning and tourism services",
+      "founded": 2005,
+      "website": "https://travelworld.com"
+    },
+    {
+      "id": 11,
+      "name": "AutoTech Motors",
+      "location": "Detroit, MI",
+      "industry": "Automotive",
+      "employees": 3500,
+      "description": "Electric vehicle technology and manufacturing",
+      "founded": 2002,
+      "website": "https://autotech.com"
+    },
+    {
+      "id": 12,
+      "name": "CreativeStudio Arts",
+      "location": "New York, NY",
+      "industry": "Media & Entertainment",
+      "employees": 250,
+      "description": "Digital content creation and design agency",
+      "founded": 2009,
+      "website": "https://creativestudio.com"
+    },
+    {
+      "id": 13,
+      "name": "DataViz Analytics",
+      "location": "San Jose, CA",
+      "industry": "Software Development",
+      "employees": 200,
+      "description": "Big data analytics and visualization platform",
+      "founded": 2016,
+      "website": "https://dataviz.com"
+    },
+    {
+      "id": 14,
+      "name": "SecureNet Security",
+      "location": "Washington, DC",
+      "industry": "Cybersecurity",
+      "employees": 350,
+      "description": "Enterprise cybersecurity solutions and services",
+      "founded": 2007,
+      "website": "https://securenet.com"
+    },
+    {
+      "id": 15,
+      "name": "BuildCraft Construction",
+      "location": "Phoenix, AZ",
+      "industry": "Construction",
+      "employees": 700,
+      "description": "Commercial construction and project management",
+      "founded": 1988,
+      "website": "https://buildcraft.com"
+    }
+  ]
+}
